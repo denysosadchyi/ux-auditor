@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / Playwright
+node_modules/
+.playwright-mcp/
+
+# Per-engagement artifacts (the repo ships templates, not deliverables)
+# Delete these patterns when you fork this repo FOR a specific engagement
+# and want to version your deliverable + screenshots.
+*-ux-audit.html
+*-ux-audit-ua.html
+screenshots/*.png
+screenshots/**/*.png
+screenshots/*.svg
+screenshots/**/*.svg
+/research-notes.md
+/project-brief.md
+/catbox-urls.txt
+
+# Keep the screenshots folder tracked (with competitors/ subdir)
+!screenshots/.gitkeep
+!screenshots/competitors/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
